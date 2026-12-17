@@ -1,5 +1,7 @@
 # Hi, I'm Muthu Krishnan A 👋
 
+[![Profile Views](https://komarev.com/ghpvc/?username=krishna-tech1&style=flat-square&color=2563EB&label=Profile+Views)](https://github.com/krishna-tech1)
+
 **Full-Stack & Flutter Engineer @ [MaestroMinds](https://github.com/krishna-tech1)** · Chennai, India *(Available for Remote & Freelance)*
 
 I design, architect, and ship production web applications, cross-platform mobile apps, and scalable backend APIs end-to-end — from clean UI and relational data modeling to cloud deployment.
@@ -24,27 +26,11 @@ I design, architect, and ship production web applications, cross-platform mobile
 
 ---
 
-## Featured Projects
+## GitHub Metrics
 
-| Project | Description | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| [**muthukrishnan-portfolio**](https://github.com/krishna-tech1/muthukrishnan-portfolio) | Interactive personal developer portfolio with 3D scenes & scroll animations | Next.js 16 · TypeScript · GSAP · Three.js | [Live Demo](https://muthu-krishnan-a.vercel.app) |
-| [**kindbite**](https://github.com/krishna-tech1/kindbite) | Community food-donation app with location discovery & real-time donor chat | Flutter · Dart · Firebase | [Repository](https://github.com/krishna-tech1/kindbite) |
-| [**relivo-app**](https://github.com/krishna-tech1/relivo-app) | Cross-platform refugee-support mobile app & API (paired with [web](https://github.com/krishna-tech1/relivo-org-web) & [admin](https://github.com/krishna-tech1/relivo-admin-app)) | Flutter · FastAPI · PostgreSQL | [Repository](https://github.com/krishna-tech1/relivo-app) |
-| [**navarathiri-ai-chatbot**](https://github.com/krishna-tech1/navarathiri-ai-chatbot) | Multilingual devotional Voice AI assistant with Tamil & English Neural TTS | React 19 · Express · Gemini AI | [Live Demo](https://navarathiri-ai-chatbot.vercel.app) |
-| [**nextjs-ecommerce-store**](https://github.com/krishna-tech1/nextjs-ecommerce-store) | Full-stack e-commerce storefront & admin panel with Sanity CMS & Zustand | Next.js 15 · Drizzle ORM · Shadcn UI | [Live Demo](https://ecommerce-theta-teal.vercel.app) |
-| [**python-web-sandbox**](https://github.com/krishna-tech1/python-web-sandbox) | Client-side Python IDE running completely in browser WebAssembly | Pyodide · Monaco Editor · JS | [Live Demo](https://py-liart-eta.vercel.app) |
-
-<details>
-<summary>More Production & Systems Work</summary>
-
-- [**tech-mould-erp**](https://github.com/krishna-tech1/tech-mould-erp) — Manufacturing ERP with SvelteKit, TypeScript & Drizzle ORM ([Live](https://tech-mould-erp.vercel.app))
-- [**campusdoc-automation-system**](https://github.com/krishna-tech1/campusdoc-automation-system) — Automated college `.docx` generation platform with React & FastAPI ([Live](https://campus-doc-automation-system.vercel.app))
-- [**one-more-mile-server**](https://github.com/krishna-tech1/one-more-mile-server) — Go backend with `sqlc`, OpenAPI, Firebase Admin, AWS S3 & WebSockets
-- [**lcdp-restaurant-api**](https://github.com/krishna-tech1/lcdp-restaurant-api) — Go Fiber + PostgreSQL (`pgx/v5`) restaurant backend
-- [**team-management-platform**](https://github.com/krishna-tech1/team-management-platform) — TypeScript/Prisma API, React admin console & Flutter employee app ([Live](https://team-management-intern-s.vercel.app))
-
-</details>
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics" />
+</p>
 
 ---
 
